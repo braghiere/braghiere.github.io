@@ -37,9 +37,13 @@ p { margin: 0 0 1rem; }
 .avatar img { width: 100%; max-width: 13rem; height: auto; border-radius: 50%; display: block; }
 .author-name { font-weight: 700; font-size: 1.15rem; margin: 1rem 0 .3rem; }
 .author-bio { margin: 0 0 .7rem; color: var(--muted); line-height: 1.45; }
-.author-meta, .links { list-style: none; padding: 0; margin: 0 0 1rem; }
+.author-meta { list-style: none; padding: 0; margin: 0 0 1rem; }
+.social { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .45rem; }
+.social a { color: var(--fg); font-size: .9rem; display: inline-flex; align-items: center; gap: .55rem; }
+.social a:hover { color: var(--link); }
+.social svg { color: var(--muted); flex: none; }
 .author-meta { color: var(--muted); }
-.author-meta li, .links li { margin-bottom: .25rem; }
+.author-meta li { margin-bottom: .2rem; }
 main { min-width: 0; max-width: 48rem; }
 
 .callout { border-left: 3px solid var(--link); background: var(--card); padding: .7rem 1rem; }
@@ -54,7 +58,7 @@ ul.cards { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-t
   .masthead-inner { padding-left: 16px; padding-right: 16px; }
   .sidebar { position: static; display: grid; grid-template-columns: 6rem 1fr; gap: 0 1.2rem; align-items: center;
     border-bottom: 1px solid var(--line); padding-bottom: 1.2rem; }
-  .sidebar .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: .8rem 0 0; }
+  .sidebar .social { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; gap: .5rem 1.1rem; margin-top: .8rem; }
   .author-name { margin-top: 0; }
   ul.cards { grid-template-columns: 1fr; }
 }
