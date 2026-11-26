@@ -1,0 +1,60 @@
+/* Shared look with renatobraghiere.com: masthead, profile sidebar, plain academic typography. */
+:root {
+  --bg: #ffffff; --fg: #222326; --muted: #6b6e75; --line: #e6e7ea;
+  --link: #1f5fa8; --link-hover: #133f72; --card: #fafbfc;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #16171a; --fg: #e6e6e6; --muted: #9a9da3; --line: #2c2e33;
+          --link: #7fb2ec; --link-hover: #a9cbf3; --card: #1c1d21; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
+h1, h2 { font-weight: 600; line-height: 1.25; }
+h1 { font-size: 1.7rem; margin: 0 0 1rem; }
+h2 { font-size: 1.3rem; margin: 2.2rem 0 .9rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); }
+p { margin: 0 0 1rem; }
+.muted { color: var(--muted); }
+.small { font-size: .88rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--fg); color: var(--bg); padding: .5rem 1rem; z-index: 10; }
+
+.masthead { border-bottom: 1px solid var(--line); }
+.masthead-inner { max-width: 72rem; margin: 0 auto; padding: .9rem 1.5rem; display: flex; flex-wrap: wrap;
+  gap: .5rem 2rem; align-items: center; justify-content: space-between; }
+.site-title { font-weight: 700; font-size: 1.1rem; color: var(--fg); }
+.site-title:hover { color: var(--fg); text-decoration: none; }
+.masthead ul { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin: 0; padding: 0; }
+.masthead ul a { color: var(--muted); font-size: .95rem; }
+.masthead ul a:hover { color: var(--fg); text-decoration: none; }
+
+.layout { max-width: 72rem; margin: 0 auto; padding: 2.5rem 1.5rem 0; display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr); gap: 3.5rem; }
+.sidebar { position: sticky; top: 1.5rem; align-self: start; font-size: .92rem; }
+.avatar img { width: 100%; max-width: 13rem; height: auto; border-radius: 50%; display: block; }
+.author-name { font-weight: 700; font-size: 1.15rem; margin: 1rem 0 .3rem; }
+.author-bio { margin: 0 0 .7rem; color: var(--muted); line-height: 1.45; }
+.author-meta, .links { list-style: none; padding: 0; margin: 0 0 1rem; }
+.author-meta { color: var(--muted); }
+.author-meta li, .links li { margin-bottom: .25rem; }
+main { min-width: 0; max-width: 48rem; }
+
+.callout { border-left: 3px solid var(--link); background: var(--card); padding: .7rem 1rem; }
+ul.cards { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: .9rem; }
+.card { height: 100%; border: 1px solid var(--line); border-radius: 6px; padding: .9rem 1.05rem; background: var(--card); }
+.card-name { display: block; font-weight: 600; margin-bottom: .3rem; }
+.card-note { display: block; font-size: .9rem; color: var(--muted); line-height: 1.5; }
+.site-footer { margin: 2.5rem 0 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted); }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.5rem 16px 0; }
+  .masthead-inner { padding-left: 16px; padding-right: 16px; }
+  .sidebar { position: static; display: grid; grid-template-columns: 6rem 1fr; gap: 0 1.2rem; align-items: center;
+    border-bottom: 1px solid var(--line); padding-bottom: 1.2rem; }
+  .sidebar .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: .8rem 0 0; }
+  .author-name { margin-top: 0; }
+  ul.cards { grid-template-columns: 1fr; }
+}

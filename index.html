@@ -1,86 +1,146 @@
-
 <!doctype html>
-<html>
-  <head>
-    <meta name="description" content="Work homepage of Dr. Renato K. Braghiere, Water Cycle and Ecosystems, NASA Jet Propulsion Laboratory, California, USA." />
-    <meta name="keywords" content="Renato Braghiere, scientist, climate, water, carbon, co2, model" />
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Model evaluation dashboards — Renato K. Braghiere</title>
+  <meta name="description" content="Interactive ILAMB benchmarking and CLM5 diagnostics dashboards from Renato K. Braghiere's research on land surface models and the global carbon cycle." />
+  <link rel="canonical" href="https://braghiere.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Model evaluation dashboards — Renato K. Braghiere" />
+  <meta property="og:description" content="Interactive ILAMB benchmarking and CLM5 diagnostics dashboards for land surface and Earth system models." />
+  <meta property="og:url" content="https://braghiere.github.io/" />
+  <meta property="og:image" content="https://renatobraghiere.com/img/profile.jpg" />
+  <link rel="stylesheet" href="stylesheets/site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <nav class="masthead-inner">
+      <a class="site-title" href="https://renatobraghiere.com/">Renato K. Braghiere</a>
+      <ul>
+        <li><a href="https://renatobraghiere.com/research/">Research</a></li>
+        <li><a href="https://renatobraghiere.com/publications/">Publications</a></li>
+        <li><a href="https://renatobraghiere.com/talks/">Talks</a></li>
+        <li><a href="https://renatobraghiere.com/data/">Data &amp; Tools</a></li>
+        <li><a href="https://renatobraghiere.com/cv/">CV</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <meta name="author" content="Dr. Renato Braghiere" />
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    <title>Dr. Renato K. Braghiere</title>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Profile">
+      <a href="https://renatobraghiere.com/" class="avatar"><img src="https://renatobraghiere.com/img/profile.jpg" alt="Renato K. Braghiere" width="700" height="700" /></a>
+      <div class="who">
+        <p class="author-name">Renato K. Braghiere</p>
+        <p class="author-bio">Research Scientist at Caltech and NASA JPL affiliate. I study how the land biosphere shapes the global carbon cycle.</p>
+        <ul class="author-meta">
+          <li>Pasadena, CA, USA</li>
+          <li><a href="https://rsfralab.github.io/">Frankenberg Lab</a>, <a href="https://www.gps.caltech.edu/people/renato-braghiere">Caltech GPS</a></li>
+          <li><a href="https://www.jpl.nasa.gov/">NASA Jet Propulsion Laboratory</a></li>
+        </ul>
+      </div>
+      <ul class="links">
+        <li><a href="https://renatobraghiere.com/">Website</a></li>
+        <li><a href="https://scholar.google.co.nz/citations?user=DsyVpKkAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0002-7722-717X">ORCID</a></li>
+        <li><a href="https://github.com/braghiere">GitHub</a></li>
+      </ul>
+    </aside>
 
-    <link rel="stylesheet" href="stylesheets/styles.css">
-    <link rel="stylesheet" href="stylesheets/pygment_trac.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-    
-  </head>
+    <main id="main">
+      <h1>Model evaluation dashboards</h1>
+      <p>
+        Interactive results from benchmarking land surface and Earth system models against observations,
+        produced for my research on the land carbon cycle. Most use the
+        <a href="https://www.ilamb.org/">International Land Model Benchmarking (ILAMB)</a> package, which scores
+        models variable by variable against reference datasets.
+      </p>
+      <p class="callout">
+        This page hosts the dashboards only. For my research, publications, and CV, please visit
+        <a href="https://renatobraghiere.com/">renatobraghiere.com</a>.
+      </p>
 
-  <body>
-    <div class="wrapper">
-      <header>
-        <h1>Dr. Renato K. Braghiere</h1>
-        <img src="https://science.jpl.nasa.gov/media/images/Renato_photo.max-255x355.jpg">
-        <p><a href="https://science.jpl.nasa.gov/division/earth-science/water-and-ecosystems/" style="color: #777">Water Cycle and Ecosystems</a> <br><a href="http://science.jpl.nasa.gov/index.cfm" style="color: #777">JPL Science</a> <br><a href="https://www.jpl.nasa.gov/" style="color: #777">NASA JPL</a><br> USA </p>
+      <h2>Featured</h2>
+      <ul class="cards">
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://trendy-dashboard.pages.dev/">TRENDY land-model dashboard <span aria-hidden="true">↗</span></a>
+            <span class="card-note">Benchmarking of the TRENDY dynamic global vegetation models used in the
+              <a href="https://globalcarbonbudget.org/">Global Carbon Budget</a> against observations.</span>
+          </div>
+        </li>
+      </ul>
 
-        <p class="view"><a href="http://braghiere.github.io/">Home</a></p>
-        <p class="view"><a href="https://science.jpl.nasa.gov/people/Braghiere/">JPL website</a></p>
-        <!--<p class="view"><a href="/research.html">Research</a></p>
-        <p class="view"><a href="/publications.html">Publications</a></p>
-        <p class="view"><a href="/grants.html">Grants</a></p>-->
-        <p class="view"><a href="https://scholar.google.co.nz/citations?user=DsyVpKkAAAAJ&hl=en">Google Scholar</a></p>
-        <!--<p class="view"><a href="/curriculum_vitae.html">Curriculum Vitae</a></p>-->
-        <!--<p class="view"><a href="https://github.com/braghiere">GitHub</a></p>
-        <p class="view"><a href="ILAMB/index.html">ILAMB_Steindinger</a></p>-->
-        <!--<p class="view"><a href="ILAMB2.4/index.html">ILAMB ECMs Maps</a></p>--> 
-        <p class="view"><a href="ILAMB_ELM_FUN_reduced_v1/index.html">ILAMB ELM-FUN_reduced</a></p>
-        <!--<p class="view"><a href="ILAMB_ELM_FUN/index.html">ILAMB ELM-FUN</a></p>--> 
-        <p class="view"><a href="ILAMB_ELM_FUN_CMIP6/index.html">ILAMB ELM-FUN CMIP6</a></p> 
-        <!--<p class="view"><a href="ILAMB_ABoVE_complete/index.html">ILAMB ABoVE</a></p>--> 
-        <p class="view"><a href="ILAMB_ABoVE_ilamb261/index.html">ILAMB ABoVE</a></p>
-        <p class="view"><a href="ILAMB_CARDAMOM/index.html">ILAMB CARDAMOM</a></p>       
-        <p class="view"><a href="ILAMB_CARDAMOM_v1/index.html">ILAMB CARDAMOM Benchmark</a></p>       
-        <!--<p class="view"><a href="ILAMB_6candidates/index.html">ILAMB pfts vs. spatial</a></p>-->
-        <!--<p class="view"><a href="ILAMB_transient/index.html">ILAMB transient</a></p>-->
-        <p class="view"><a href="ILAMB_CliMA_test/index.html">ILAMB CliMA Land test</a></p>
-        <p class="view"><a href="ILAMB_CMIP6_ERA5/index.html">ILAMB CMIP6 ERA5</a></p>
-        <p class="view"><a href="ILAMB_CliMA_gpp_et/index.html">ILAMB CliMA</a></p>
-        <p class="view"><a href="Myccost_I2000Clm50BgcCrop_kparams.1_14-Myccost_I2000Clm50BgcCrop_control.1_14/setsIndex.html">Observationally Constrained Mycorrhizae CLMv5.0</a></p>
-        <p class="view"><a href="Myccost_ISSP585Clm50BgcCrop_kparams.2015_2048-Myccost_ISSP585Clm50BgcCrop_control.2015_2048/setsIndex.html">Observationally Constrained Mycorrhizae CLMv5.0 FUTURE</a></p>
-        <!--<p class="view"><a href="I1850Clm50BgcCropSulman.2000_2010-I1850Clm50BgcCropStein.2000_2010/index.html">Steidinger vs. Sulman</a></p>-->
-        <!--<p class="view"><a href="I1850Clm50BgcCropSoudzi.2000_2010-I1850Clm50BgcCrop.2000_2010/index.html">CLMv5.0 vs. Soudzilovskaia</a></p>-->
-      <!--<p class="view"><a href="index_transient.html">Transient runs 1850-2010</a></p>-->
-      <!--<p class="view"><a href="index_transient_2000.html">Transient runs 2000-2010</a></p>-->
-      <!--<p class="view"><a href="index_pft.html">Pre-Industrial PFT</a></p>-->
-      <!--<p class="view"><a href="index_spatial.html">Pre-Industrial Spatial</a></p>--> 
-      <!--<p class="view"><a href="index_future.html">Future</a></p>-->
-      </header>
-      <section>
+      <h2>ILAMB benchmarking</h2>
+      <ul class="cards">
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/ILAMB_CliMA_gpp_et/index.html">ClimaLand calibration <span aria-hidden="true">↗</span></a>
+            <span class="card-note">Uncalibrated and calibrated <a href="https://github.com/CliMA/ClimaLand.jl">ClimaLand</a> runs (March 2026) compared with the CMIP6 ensemble.</span>
+          </div>
+        </li>
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/ILAMB_CARDAMOM_v1/index.html">CMIP6 benchmarked against CARDAMOM <span aria-hidden="true">↗</span></a>
+            <span class="card-note">Twelve CMIP6 Earth system models and their ensemble mean, scored using the CARDAMOM data-constrained carbon cycle reanalysis (2001–2021) as the reference.</span>
+          </div>
+        </li>
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/ILAMB_CARDAMOM/index.html">CARDAMOM vs. CMIP6 ensemble <span aria-hidden="true">↗</span></a>
+            <span class="card-note">CARDAMOM compared with the CMIP6 multi-model mean across carbon, water, and energy variables.</span>
+          </div>
+        </li>
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/ILAMB_ABoVE_ilamb261/index.html">Arctic-Boreal (ABoVE) <span aria-hidden="true">↗</span></a>
+            <span class="card-note">Nineteen CMIP5 and CMIP6 models and both ensemble means evaluated over the Arctic-Boreal region.
+              See <a href="https://doi.org/10.1088/1748-9326/acb226">Braghiere et al. (2023)</a>.</span>
+          </div>
+        </li>
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/ILAMB_CMIP6_ERA5/index.html">CMIP6 models vs. ERA5 <span aria-hidden="true">↗</span></a>
+            <span class="card-note">ACCESS-ESM1-5, CESM2, NorESM2-LM, UKESM1-0-LL and their ensemble mean, with ERA5 among the reference datasets.</span>
+          </div>
+        </li>
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/ILAMB_ELM_FUN_CMIP6/index.html">ELM-FUN nutrient uptake <span aria-hidden="true">↗</span></a>
+            <span class="card-note">The E3SM land model with FUN 2.0 and FUN 3.0 nutrient acquisition, compared with default ELM and the CMIP6 ensemble.</span>
+          </div>
+        </li>
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/ILAMB_ELM_FUN_reduced_v1/index.html">ELM-FUN (reduced set) <span aria-hidden="true">↗</span></a>
+            <span class="card-note">E3SM with and without FUN 2.0 / 3.0 on a reduced set of carbon and hydrology benchmarks.</span>
+          </div>
+        </li>
+      </ul>
 
-      <!--<div class="floated_img">
-        <img src="/images/visitors.JPG" style="width: 100%; height: 100%"  >
-        <p>test</p>
-      </div>-->
-   
+      <h2>Mycorrhizal nutrient costs in CLM5</h2>
+      <ul class="cards">
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/Myccost_I2000Clm50BgcCrop_kparams.1_14-Myccost_I2000Clm50BgcCrop_control.1_14/setsIndex.html">Present day <span aria-hidden="true">↗</span></a>
+            <span class="card-note">CLM5 diagnostics: observationally constrained mycorrhizal cost parameters vs. control.</span>
+          </div>
+        </li>
+        <li>
+          <div class="card">
+            <a class="card-name" href="https://braghiere.github.io/Myccost_ISSP585Clm50BgcCrop_kparams.2015_2048-Myccost_ISSP585Clm50BgcCrop_control.2015_2048/setsIndex.html">Future (SSP5-8.5, 2015–2048) <span aria-hidden="true">↗</span></a>
+            <span class="card-note">The same comparison under a high-emissions scenario.</span>
+          </div>
+        </li>
+      </ul>
+      <p class="muted small">
+        Background: <a href="https://doi.org/10.1029/2021GL094514">Braghiere et al. (2021), GRL</a> and
+        <a href="https://doi.org/10.1029/2022MS003204">Braghiere et al. (2022), JAMES</a>.
+      </p>
 
-      <center>
-      
-      <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?d=0Jty6SPMXPUG1fmPjVS1-NMke_Yt9V5SANlbcnQgQA4&cl=ffffff&w=a"></script>
-
-</center>
-
-      </section>
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-144576283-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-     gtag('config', 'UA-144576283-1');  
-     
-  </script>
-
-  </body>
+      <footer class="site-footer">© 2026 Renato K. Braghiere · <a href="https://renatobraghiere.com/">renatobraghiere.com</a></footer>
+    </main>
+  </div>
+</body>
 </html>
