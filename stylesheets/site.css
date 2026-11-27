@@ -45,6 +45,7 @@ p { margin: 0 0 1rem; }
 .author-meta { color: var(--muted); }
 .author-meta li { margin-bottom: .2rem; }
 main { min-width: 0; max-width: 48rem; }
+.layout-single { display: block; max-width: 48rem; }
 
 .callout { border-left: 3px solid var(--link); background: var(--card); padding: .7rem 1rem; }
 ul.cards { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: .9rem; }
