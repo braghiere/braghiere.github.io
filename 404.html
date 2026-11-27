@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://renatobraghiere.com; style-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://renatobraghiere.com; style-src 'self'; script-src https://static.cloudflareinsights.com https://cloud.umami.is; connect-src https://cloudflareinsights.com https://cloud.umami.is https://gateway.umami.is; base-uri 'none'; form-action 'none'" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Page not found — Renato K. Braghiere</title>
   <meta name="robots" content="noindex" />
@@ -20,5 +20,7 @@
   </div>
   <!-- Cloudflare Web Analytics (cookieless) -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "89d607cfe7cc409aac36013b82bcbe57"}'></script>
+  <!-- Umami analytics (cookieless) -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="fb845215-6ac5-4b45-b8a1-065af10d4458"></script>
 </body>
 </html>
